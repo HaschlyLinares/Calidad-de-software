@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeRacer Kids - Aventura de Mecanografía</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="bounce">🚀 TypeRacer Kids 🎮</h1>
+            <p>¡Aprende mecanografía y calidad de software en una aventura divertida!</p>
+            <div class="floating" style="font-size: 2rem; margin-top: 10px;">
+                🏎️ 💨 ✨
+            </div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="#introduction"><i class="fas fa-home"></i> Inicio</a></li>
+                <li><a href="#components"><i class="fas fa-puzzle-piece"></i> Componentes</a></li>
+                <li><a href="#game-section"><i class="fas fa-gamepad"></i> Jugar</a></li>
+                <li><a href="#evaluation"><i class="fas fa-star"></i> Evaluación</a></li>
+                <li><a href="#videos"><i class="fas fa-video"></i> Videos</a></li>
+                <li><a href="#conclusions"><i class="fas fa-trophy"></i> Premios</a></li>
+            </ul>
+        </nav>
+
+        <section id="introduction">
+            <h2>¡Bienvenido a la Aventura TypeRacer!</h2>
+            <p>En este juego súper divertido, aprenderás a escribir rápido en el teclado mientras descubres los secretos de la calidad de software. ¡Es como una carrera de coches, pero con letras!</p>
+
+            <p>Typeracer Kids se desarrolló como una plataforma web educativa que combina el aprendizaje de mecanografía con principios de calidad de software. El desarrollo se realizó en tres fases principales:</p>
+
+              <p> 1. Diseño de la experiencia de usuario enfocada en niños con interfaz colorida y elementos gamificados </p>
+                
+               <p>2. Implementación del juego de carreras con sistema de progreso visual y retroalimentación inmediata</p>
+                
+             <p>  3. Integración de componentes educativos sobre calidad de software de forma didáctica</p>
+            
+            <div class="info-box">
+                <div class="emoji">🎨</div>
+                <div>
+                    <h3>¿Qué es la Calidad de Software?</h3>
+                    
+                    <p>La calidad de software se refiere al grado en que un programa cumple correctamente con lo que se espera de él, es decir, que funcione bien, sea confiable, fácil de usar y seguro para los usuarios.
+
+                        No se trata solo de que la aplicación "sirva", sino de que lo haga de manera eficiente, sin errores y satisfaciendo las necesidades del usuario final.</p>
+
+
+                        <p>Es como construir un castillo de bloques: si usas bloques buenos y los pones en el lugar correcto, tu castillo será fuerte y bonito. ¡Lo mismo pasa con los programas de computadora!</p>
+
+                </div>
+            </div>
+            
+            <h3>Beneficios de Escribir Rápido y Bien</h3>
+            <div class="benefits-grid">
+                <div class="component-card">
+                    <h3>🚀 Más Rápido</h3>
+                    <p>Terminarás tus tareas de la escuela más rápido</p>
+                </div>
+                <div class="component-card">
+                    <h3>🎯 Más Preciso</h3>
+                    <p>Cometerás menos errores al escribir</p>
+                </div>
+                <div class="component-card">
+                    <h3>😊 Más Divertido</h3>
+                    <p>Escribir en la computadora será como un juego</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="components">
+            <h2>Componentes Esenciales de la Calidad de Software</h2>
+            <p>Explora los elementos fundamentales que garantizan la calidad en el desarrollo de software profesional:</p>
+            
+            <div class="components-grid">
+                <div class="component-card interactive" onclick="openModal('norms')">
+                    <h3>📋 Normas y Estándares</h3>
+                    <p>Conoce los frameworks y estándares internacionales que rigen la calidad del software.</p>
+                    <div class="card-footer">Click para explorar →</div>
+                </div>
+                
+                <div class="component-card interactive" onclick="openModal('models')">
+                    <h3>📊 Modelos de Calidad</h3>
+                    <p>Descubre los modelos de referencia para evaluar y mejorar la calidad del software.</p>
+                    <div class="card-footer">Click para explorar →</div>
+                </div>
+                
+                <div class="component-card interactive" onclick="openModal('processes')">
+                    <h3>⚙️ Procesos de Desarrollo</h3>
+                    <p>Metodologías y prácticas para construir software de alta calidad.</p>
+                    <div class="card-footer">Click para explorar →</div>
+                </div>
+                
+                <div class="component-card interactive" onclick="openModal('testing')">
+                    <h3>🧪 Pruebas y Verificación</h3>
+                    <p>Técnicas y estrategias para garantizar que el software funcione correctamente.</p>
+                    <div class="card-footer">Click para explorar →</div>
+                </div>
+                
+                <div class="component-card interactive" onclick="openModal('metrics')">
+                    <h3>📈 Métricas y Medición</h3>
+                    <p>Indicadores cuantitativos para evaluar y mejorar la calidad del software.</p>
+                    <div class="card-footer">Click para explorar →</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="game-section">
+            <h2>🏎️ ¡Carrera de Mecanografía!</h2>
+            <p>Escribe el texto lo más rápido que puedas para que tu coche llegue primero a la meta.</p>
+            
+        
+            <div class="speed-selector">
+                <h3>🕐 Elige tu velocidad:</h3>
+                <div class="speed-buttons">
+                    <button class="speed-btn active" data-time="30">🐢 Experto (30s)</button>
+                    <button class="speed-btn" data-time="60">⚡ Desafío (1min)</button>
+                    <button class="speed-btn" data-time="120">🚀 Rápido (2min)</button>
+                    <button class="speed-btn" data-time="180">🏁 Normal (3min)</button>
+                </div>
+                <p id="time-info">Tienes <span id="selected-time">30</span> segundos para completar el texto</p>
+            </div>
+            
+            <div id="game-container">
+                <div id="race-track">
+                    <div class="player-car" id="myCar">🚗ÚT</div>
+                    <div class="player-car" id="opponentCar">🚙 TOꓭ</div>
+                    <div class="finish-line"></div>
+                    <div class="track-markers">
+                        <div class="track-marker">25%</div>
+                        <div class="track-marker">50%</div>
+                        <div class="track-marker">75%</div>
+                    </div>
+                    <div class="carril-lines">
+                        <div class="carril-line"></div>
+                        <div class="carril-line"></div>
+                        <div class="carril-line"></div>
+                    </div>
+                </div>
+                
+                <div id="text-to-type">
+                    <span id="typed-text"></span><span id="remaining-text"></span>
+                </div>
+                
+                <textarea id="typing-area" placeholder="¡Escribe aquí para empezar la carrera!"></textarea>
+                
+                <div id="stats">
+                    <div class="stat">
+                        <span>Velocidad: <span id="speed">0</span> PPM</span>
+                    </div>
+                    <div class="stat">
+                        <span>Precisión: <span id="accuracy">100%</span></span>
+                    </div>
+                    <div class="stat">
+                        <span>Tiempo: <span id="timer">30</span>s</span>
+                    </div>
+                    <div class="stat">
+                        <span>Progreso: <span id="progress">0%</span></span>
+                    </div>
+                </div>
+
+                <div id="controls">
+                    <button id="start-btn"><i class="fas fa-play"></i> Iniciar Carrera</button>
+                    <button id="reset-btn"><i class="fas fa-redo"></i> Reiniciar</button>
+                </div>
+            </div>
+        </section>
+
+    
+
+    <!--SECCIÓN DE EVALUACIONES -->
+    <!--SECCIÓN DE EVALUACIONES -->
+<section id="evaluation">
+    <div class="container">
+        <div class="evaluation-header">
+            <h2 class="evaluation-title">🌐 Evaluador de Calidad Web</h2>
+            
+        </div>
+        
+        <div class="evaluation-content" id="evaluation-content">
+            <div class="input-section">
+                <div class="url-input-container">
+                    <input type="url" id="url-input" class="url-input" placeholder="https://tu-sitio-web.com">
+                    <button id="evaluate-btn" class="evaluate-btn">🔍 Evaluar</button>
+                </div>
+                
+                <div class="demo-sites">
+                    <p>Prueba con estos sitios:</p>
+                    <div class="demo-buttons-container">
+                        <button class="demo-btn" data-url="https://google.com">Google</button>
+                        <button class="demo-btn" data-url="https://github.com">GitHub</button>
+                        <button class="demo-btn" data-url="https://youtube.com/">YouTube</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+                <p>Analizando el sitio web...</p>
+            </div>
+            
+            <div class="error-message" id="error-message"></div>
+            <div class="warning-message" id="warning-message"></div>
+            
+            
+            <div class="results-section" id="results-section">
+                <div class="website-info" id="website-info">
+                    <div class="website-icon">🌐</div>
+                    <div class="website-details">
+                        <h2 id="website-title">Título del sitio</h2>
+                        <p id="website-url">URL del sitio</p>
+                        <div id="domain-check" class="domain-check" style="display: none;"></div>
+                    </div>
+                </div>
+                
+                <h2>Calificación Final</h2>
+                <div class="final-score-card">
+                    <div class="final-score" id="final-score">0.0</div>
+                    <div class="score-visual" id="score-visual"></div>
+                    <div class="grade-badge" id="grade-badge">No evaluado</div>
+                </div>
+                
+                <h2 class="metrics-title">Métricas Detalladas</h2>
+                
+                <div class="evaluation-grid" id="metrics-grid"></div>
+                
+                <div class="recommendations">
+                    <h3>💡 Recomendaciones de Mejora</h3>
+                    <div id="recommendations-list"></div>
+                </div>
+                
+            </div>  
+        </div>
+    </div>
+    <button id="toggle-evaluation" class="toggle-btn">
+        <i class="fas fa-chevron-down"></i> Ocultar Evaluación
+    </button>
+</section>
+
+
+
+        <section id="videos">
+            <h2>📺 Videos Divertidos para Aprender</h2>
+            <p>Mira estos videos cortos para aprender más sobre calidad de software de una forma súper divertida:</p>
+            
+            <div class="videos-grid">
+                <div class="video-placeholder">
+                    <iframe width="100%" height="180" src="https://www.youtube.com/embed/fzTV-Ebk5Cg?si=GXp5ia8ZAp5Gz159&amp;start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <h3>Normas de Calidad</h3>
+                    <p>¡Aprende las reglas del juego!</p>
+                </div>
+                
+                <div class="video-placeholder">
+                    <iframe width="100%" height="180" src="https://www.youtube.com/embed/z3EOHhy_E8k?si=jgdOagyhEqE_KGNK&amp;start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <h3>Modelos de Calidad</h3>
+                    <p>Construye como un profesional</p>
+                </div>
+                
+                <div class="video-placeholder">
+                    <iframe width="100%" height="180" src="https://www.youtube.com/embed/byf9qxXmL8I?si=M4185Gnzm0RPI_Ug&amp;start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <h3>Código Limpio</h3>
+                    <p>Mantén tu código ordenado</p>
+                </div>
+                
+                <div class="video-placeholder">
+                    <iframe width="100%" height="180" src="https://www.youtube.com/embed/Uf1Kk52ONYc?si=SfA-NLKWdMTlIqNh&amp;start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <h3>Pruebas de Software</h3>
+                    <p>Encuentra errores </p>
+                </div>
+
+                <div class="video-placeholder">
+                    <iframe width="100%" height="180" src="https://www.youtube.com/embed/_4GoEaLHFqY?si=RQmDPe_9he_Q0JRq&amp;start=2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <h3>Métricas y Medición</h3>
+                    <p>Resultados que cuentan</p>
+                </div>
+
+                <div class="video-placeholder">
+                    <iframe width="100%" height="180" src="https://www.youtube.com/embed/hglbmo2Fwpg?si=ns5JyFmf_V9OPBDk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <h3>Calidad de software</h3>
+                    <p>Mi video 😊 </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="conclusions">
+            <h2>🎉 Conclusiones y Recomendaciones</h2>
+
+            <P>TypeRacer Kids demuestra que es posible desarrollar software educativo de alta calidad integrando principios de ingeniería de software con diseño centrado en el usuario. La aplicación cumple consistentemente con atributos esenciales de calidad  la confiabilidad del temporizador y progreso del juego, la usabilidad intuitiva con navegación por secciones y selectores de velocidad, la eficiencia en el rendimiento de la pista de carreras, la mantenibilidad del código modular de componentes interactivos, la portabilidad multiplataforma probada en diferentes navegadores, la compatibilidad con diferentes dispositivos mediante diseño responsive, y la experiencia de usuario excepcional con efectos visuales, diplomas descargables y retroalimentación inmediata que mantienen a los niños motivados mientras aprenden calidad de software de forma divertida y práctica a través del juego interactivo.</P>
+            
+            <h3>Lo que Aprendimos</h3>
+            <div class="learned-grid">
+                <div class="component-card">
+                    <h3>⭐ La práctica hace al maestro</h3>
+                    <p>Cuanto más escribas, más rápido y mejor lo harás</p>
+                </div>
+                <div class="component-card">
+                    <h3>🎮 Aprender puede ser divertido</h3>
+                    <p>Los juegos hacen que aprender sea más emocionante</p>
+                </div>
+                <div class="component-card">
+                    <h3>🏆 La calidad es importante</h3>
+                    <p>Hacer las cosas bien desde el principio ahorra tiempo</p>
+                </div>
+            </div>
+
+           
+            
+            <h3>¡Tus Premios por Jugar!</h3>
+            <div class="prizes-section">
+                <div class="prize-emoji">🏆 🎖️ ⭐</div>
+                <p>¡Cada vez que juegues estarás ganando experiencia y mejorando tus habilidades!</p>
+                <button id="download-btn">
+                    <i class="fas fa-download"></i> 📄 Descargar Diploma de Mecanografía
+                </button>
+            </div>
+        </section>
+
+        <footer>
+            <p>TypeRacer Kids - Donde aprender es una aventura divertida</p>
+            <p>© 2025 - Diseñado con ❤️ para niños curiosos</p>
+            <div class="footer-emojis">
+                🚀 🏎️ 🎮 🎨 🏆
+            </div>
+        </footer>
+    </div>
+
+   
+    <div id="content-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div id="modal-body">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="java.js"></script>
+</body>
+</html>
